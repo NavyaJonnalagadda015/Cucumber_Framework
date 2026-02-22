@@ -1,0 +1,43 @@
+2026-02-22 07:02:404 INFO  WaitHelper:23 - waiting for element visibilityOf..
+2026-02-22 07:02:640 INFO  WaitHelper:26 - element is visible..
+2026-02-22 07:02:578 INFO  WaitHelper:23 - waiting for element visibilityOf..
+2026-02-22 07:02:599 INFO  WaitHelper:26 - element is visible..
+2026-02-22 07:02:919 INFO  WaitHelper:23 - waiting for element visibilityOf..
+2026-02-22 07:02:963 INFO  WaitHelper:26 - element is visible..
+2026-02-22 07:02:621 INFO  WaitHelper:23 - waiting for element visibilityOf..
+2026-02-22 07:02:650 INFO  WaitHelper:26 - element is visible..
+2026-02-22 07:02:540 INFO  WaitHelper:23 - waiting for element visibilityOf..
+2026-02-22 07:02:559 INFO  WaitHelper:26 - element is visible..
+2026-02-22 07:02:494 INFO  WaitHelper:23 - waiting for element visibilityOf..
+2026-02-22 07:02:526 INFO  WaitHelper:26 - element is visible..
+2026-02-22 07:02:178 INFO  WaitHelper:23 - waiting for element visibilityOf..
+2026-02-22 07:02:205 INFO  WaitHelper:26 - element is visible..
+2026-02-22 07:02:50 INFO  WaitHelper:23 - waiting for element visibilityOf..
+2026-02-22 07:02:67 INFO  WaitHelper:26 - element is visible..
+2026-02-22 07:02:722 INFO  WaitHelper:23 - waiting for element visibilityOf..
+2026-02-22 07:02:764 INFO  WaitHelper:26 - element is visible..
+2026-02-22 07:02:463 INFO  WaitHelper:23 - waiting for element visibilityOf..
+2026-02-22 07:02:497 INFO  WaitHelper:26 - element is visible..
+2026-02-22 07:02:531 INFO  ServiceHooks:46 - Complete flow - Create, Login, Delete, Wrong credentials is pass
+2026-02-22 07:02:667 INFO  WaitHelper:23 - waiting for element visibilityOf..
+2026-02-22 07:02:721 INFO  WaitHelper:26 - element is visible..
+2026-02-22 07:02:306 INFO  WaitHelper:23 - waiting for element visibilityOf..
+2026-02-22 07:02:326 INFO  WaitHelper:26 - element is visible..
+2026-02-22 07:02:195 INFO  WaitHelper:23 - waiting for element visibilityOf..
+2026-02-22 07:02:223 INFO  WaitHelper:26 - element is visible..
+2026-02-22 07:02:896 INFO  WaitHelper:23 - waiting for element visibilityOf..
+2026-02-22 07:02:913 INFO  WaitHelper:26 - element is visible..
+2026-02-22 07:02:589 INFO  WaitHelper:23 - waiting for element visibilityOf..
+2026-02-22 07:02:612 INFO  WaitHelper:26 - element is visible..
+2026-02-22 07:02:624 INFO  ServiceHooks:46 - Delete account flow - cancel is pass
+2026-02-22 07:02:64 INFO  WaitHelper:23 - waiting for element visibilityOf..
+2026-02-22 07:02:156 INFO  WaitHelper:26 - element is visible..
+2026-02-22 07:02:809 INFO  WaitHelper:23 - waiting for element visibilityOf..
+2026-02-22 07:02:872 INFO  WaitHelper:26 - element is visible..
+2026-02-22 07:02:614 INFO  WaitHelper:23 - waiting for element visibilityOf..
+2026-02-22 07:02:641 INFO  WaitHelper:26 - element is visible..
+2026-02-22 07:02:668 INFO  ServiceHooks:46 - Login with local profile is pass
+2026-02-22 07:02:580 INFO  WaitHelper:23 - waiting for element visibilityOf..
+2026-02-22 07:02:657 INFO  WaitHelper:26 - element is visible..
+2026-02-22 07:02:704 INFO  WaitHelper:23 - waiting for element visibilityOf..
+2026-02-22 07:02:742 INFO  WaitHelper:26 - element is visible..

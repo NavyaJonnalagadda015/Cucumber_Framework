@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delete Account - Local Test</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 450px; margin: 60px auto; padding: 20px; }
+    h1 { margin-bottom: 16px; }
+    .warning { background: #fef3c7; color: #92400e; padding: 12px; border-radius: 6px; margin-bottom: 20px; }
+    .btns { display: flex; gap: 12px; }
+    button { flex: 1; padding: 12px; border-radius: 6px; cursor: pointer; font-size: 16px; }
+    #confirmBtn { background: #dc2626; color: white; border: none; }
+    #confirmBtn:hover { background: #b91c1c; }
+    #cancelBtn { background: #e5e7eb; color: #374151; border: 1px solid #d1d5db; }
+    #cancelBtn:hover { background: #d1d5db; }
+    a { color: #2563eb; margin-top: 16px; display: inline-block; }
+  </style>
+</head>
+<body>
+  <h1>Delete account</h1>
+  <p class="warning">Are you sure you want to delete your account? This action cannot be undone.</p>
+  <p>Logged in as: <span id="displayUser">Guest</span></p>
+  <div class="btns">
+    <button id="confirmBtn">Yes, delete my account</button>
+    <button id="cancelBtn">Cancel</button>
+  </div>
+  <a href="login.html" id="backLink">Back to login</a>
+  <script>
+    var params = new URLSearchParams(window.location.search);
+    var user = params.get('user') || 'Guest';
+    document.getElementById('displayUser').textContent = user;
+    document.getElementById('confirmBtn').onclick = function() {
+      document.body.innerHTML = '<h1>Account deleted</h1><p>Your account has been deleted. Redirecting to login...</p>';
+      setTimeout(function() { window.location.href = 'login.html?deleted=1'; }, 800);
+    };
+    document.getElementById('cancelBtn').onclick = function() {
+      window.location.href = 'dashboard.html?user=' + encodeURIComponent(user);
+    };
+  </script>
+</body>
+</html>
